@@ -1,0 +1,21 @@
+* { box-sizing: border-box; margin: 0; }
+body { font-family: "Segoe UI", Roboto, sans-serif; background: #e9eef2; color: #16242f; padding: 16px; }
+.app { max-width: 860px; height: calc(100vh - 32px); margin: auto; display: flex; flex-direction: column; background: #fff; border: 1px solid #c9d5de; border-radius: 8px; overflow: hidden; }
+header { padding: 14px 18px; background: #0f5c6e; color: #fff; display: flex; justify-content: space-between; gap: 12px; }
+h1 { font-size: 18px; }
+.body { flex: 1; display: flex; min-height: 0; }
+aside { width: 220px; border-right: 1px solid #c9d5de; overflow-y: auto; }
+aside button { width: 100%; text-align: left; background: none; color: inherit; border-bottom: 1px solid #e1e8ee; border-radius: 0; }
+aside button.active { background: #d5ecf0; }
+aside button.unread { font-weight: 700; }
+main { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+#messages { flex: 1; overflow-y: auto; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+.msg { max-width: 75%; align-self: flex-start; background: #eef2f5; padding: 8px 12px; border-radius: 8px; overflow-wrap: anywhere; white-space: pre-wrap; }
+.msg.mine { align-self: flex-end; background: #cfe9ee; }
+.msg small { display: block; color: #52656f; }
+.bar { display: flex; gap: 8px; padding: 12px; border-top: 1px solid #c9d5de; }
+input { flex: 1; min-width: 0; padding: 10px; border: 1px solid #9fb3c0; border-radius: 6px; font: inherit; }
+button { padding: 10px 16px; border: 0; border-radius: 6px; background: #0f5c6e; color: #fff; font: inherit; cursor: pointer; }
+button:disabled { opacity: .5; cursor: default; }
+[hidden] { display: none !important; }
+@media (max-width: 600px) { aside { width: 130px; } }

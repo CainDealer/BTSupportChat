@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hỗ trợ khách hàng</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+    <header><h1>Hỗ trợ khách hàng</h1><span id="status">Chưa kết nối</span></header>
+    <form class="bar" id="join"><input id="name" maxlength="50" placeholder="Tên của bạn" required><button>Bắt đầu chat</button></form>
+    <div class="body">
+        
+        <main>
+            <div id="messages"></div>
+            <form class="bar" id="form">
+                <input id="input" maxlength="1000" placeholder="Nhập tin nhắn" autocomplete="off">
+                <button id="send" disabled>Gửi</button>
+            </form>
+        </main>
+    </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@stomp/stompjs@7.0.0/bundles/stomp.umd.min.js"></script>
+<script src="common.js"></script>
+<script src="customer.js"></script>
+</body>
+</html>
